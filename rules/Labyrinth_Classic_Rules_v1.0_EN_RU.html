@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Labyrinth — Classic Rules v1.0 (EN/RU)</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; margin:24px; line-height:1.35;}
+h1{font-size:22px; text-align:center; margin:0 0 18px;}
+.grid{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
+.card{border:1px solid #bbb; border-radius:10px; padding:12px;}
+.card h2{font-size:14px; margin:0 0 8px;}
+@media (max-width: 900px){ .grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<h1>Labyrinth — Classic Rules v1.0 (EN / RU)</h1>
+<div class="grid">
+<div class="card"><h2>Game Description</h2>Labyrinth is a two-player game about exploring an opponent-drawn maze using deduction and turn-based movement.<br/><br/>
+<b>Origins.</b> The game comes from an oral tradition known as “Labyrinth”, played in Saint Petersburg in the 1990s. These rules document the classic one-on-one (duel) version.<br/><br/>
+<b>Board Size.</b> The classic size is 7×7, chosen experimentally to balance game length and deductive depth.</div>
+<div class="card"><h2>Описание игры</h2>Лабиринт — игра для двух игроков про исследование лабиринта соперника с помощью дедукции и пошаговых ходов.<br/><br/>
+<b>Происхождение.</b> Игра известна по устной традиции под названием «Лабиринт» (Санкт-Петербург, 1990-е). Данные правила фиксируют классическую дуэльную версию (один на один).<br/><br/>
+<b>Размер поля.</b> Классический размер — 7×7, выбран экспериментально для баланса длительности партии и глубины дедукции.</div>
+<div class="card"><h2>Objective</h2>Find the Treasure and exit the labyrinth through one of the two exits.</div>
+<div class="card"><h2>Цель</h2>Найти Клад и выйти из лабиринта через один из двух выходов.</div>
+<div class="card"><h2>Game Setup</h2>• Each player draws a labyrinth for the opponent.<br/>
+• The labyrinth is a rectangular grid (typically 7×7) with no empty cells, loops, or enclosed internal areas.<br/>
+• The outer boundary is a solid wall called the Monolith.<br/>
+• Exactly two exits exist on the Monolith (exits are passable wall segments).<br/>
+• Special cells are all distinct: Start (S), Treasure (T), Arsenal (A).<br/>
+• Two Holes (○ ○) are placed on ordinary cells; holes cannot be on S/T/A. Hole cells may be adjacent to exits.</div>
+<div class="card"><h2>Подготовка игры</h2>• Каждый игрок рисует лабиринт для соперника.<br/>
+• Лабиринт — прямоугольная сетка (обычно 7×7) без пустых клеток, петель и полностью замкнутых областей.<br/>
+• Внешняя граница — сплошная стенка, называемая Монолитом.<br/>
+• На монолите ровно два выхода (выходы — проходимые участки стенки).<br/>
+• Особые клетки различны: Старт (С), Клад (К), Арсенал (А).<br/>
+• Также размещаются две дырки (○ ○) на обычных клетках; дырки не могут быть на С/К/А. Клетки с дырками могут находиться у выходов.</div>
+<div class="card"><h2>Visibility & Knowledge</h2>• The player has access only to information revealed through previous moves.<br/>
+• Discovered corridors and walls become visible to the player.<br/>
+• Undiscovered walls remain unknown; the full maze is not visible at the start.<br/>
+• The absolute position within the labyrinth and the location of the monolith are deduced gradually during play.</div>
+<div class="card"><h2>Видимость и знание</h2>• Игрок располагает только информацией, открытой в ходе предыдущих ходов.<br/>
+• Открытые проходы и стенки становятся известны игроку.<br/>
+• Неоткрытые стенки остаются неизвестными; весь лабиринт в начале не виден.<br/>
+• Абсолютное положение в лабиринте и расположение монолита выводятся постепенно в процессе игры.</div>
+<div class="card"><h2>Turns & Movement</h2>• Players take turns.<br/>
+• A turn begins by declaring a direction: Up / Down / Left / Right.<br/>
+• If there is a wall, the opponent announces “Wall” and the player may choose another direction.<br/>
+• If there is no wall, the move is made and the turn ends.</div>
+<div class="card"><h2>Ходы и перемещение</h2>• Игроки ходят по очереди.<br/>
+• Ход начинается с объявления направления: вверх / вниз / влево / вправо.<br/>
+• Если есть стенка, соперник объявляет «Стенка», и можно выбрать другое направление.<br/>
+• Если стенки нет, шаг выполняется и ход заканчивается.</div>
+<div class="card"><h2>Holes</h2>• There are exactly two holes forming a linked pair.<br/>
+• Entering a hole counts as the move and immediately transfers the player to the other hole.<br/>
+• The player does not know the location of the other hole unless it was discovered previously.<br/>
+• On the next turn, the player may either continue from the current location or Jump Back to the previous hole. Jump Back is a full move.</div>
+<div class="card"><h2>Дырки</h2>• В игре ровно две дырки, образующие связанную пару.<br/>
+• Попадание в дырку считается ходом и сразу переносит игрока в другую дырку.<br/>
+• Игрок не знает расположение второй дырки, если оно не было открыто ранее.<br/>
+• На следующем ходу игрок может продолжить движение или прыгнуть назад в предыдущую дырку. Прыжок назад — отдельный ход.</div>
+<div class="card"><h2>Monolith & Grenades</h2>• The Monolith cannot be destroyed.<br/>
+• Each player starts with one grenade; one additional grenade exists in the Arsenal.<br/>
+• Grenades can destroy one internal wall but cannot destroy the Monolith.</div>
+<div class="card"><h2>Монолит и гранаты</h2>• Монолит разрушить нельзя.<br/>
+• У каждого игрока в начале одна граната; ещё одна граната находится в Арсенале.<br/>
+• Граната разрушает одну внутреннюю стенку, но не Монолит.</div>
+<div class="card"><h2>Exits & Victory</h2>• A player may pass an exit without noticing it.<br/>
+• Attempting to exit without the Treasure results in no move.<br/>
+• Exiting after finding the Treasure wins the game.</div>
+<div class="card"><h2>Выходы и победа</h2>• Игрок может пройти мимо выхода, не заметив его.<br/>
+• Попытка выхода без Клада не даёт хода.<br/>
+• Выход после нахождения Клада означает победу.</div>
+</div>
+</body>
+</html>
